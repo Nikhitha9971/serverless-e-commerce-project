@@ -1,0 +1,25 @@
+# AWS credentials and secrets
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+
+# SSH keys
+*.pem
+*.key
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Dependencies
+node_modules/
+
+# Editor files
+.vscode/
